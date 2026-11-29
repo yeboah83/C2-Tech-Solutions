@@ -1,0 +1,23 @@
+{
+  "name": "c2-tech-solutions",
+  "version": "1.0.0",
+  "description": "C2 Tech Solutions - IT Services & Technology Training",
+  "main": "index.html",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yeboah83/C2-Tech-Solutions.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/yeboah83/C2-Tech-Solutions/issues"
+  },
+  "homepage": "https://github.com/yeboah83/C2-Tech-Solutions#readme",
+  "dependencies": {
+    "@vercel/analytics": "^2.0.1"
+  }
+}
